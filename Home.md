@@ -12,8 +12,7 @@ git clone https://github.com/cogeorg/black_rhino
 once you have the repo, you need to clone abm_template as well (submodule)  
 git submodule update --init --recursive  
 
-__FOLDER STRUCTURE__
-
+[__FOLDER STRUCTURE__](https://github.com/cogeorg/black_rhino/wiki/1.-Folder-structure)
 
 
 __INSTRUCTIONS__
