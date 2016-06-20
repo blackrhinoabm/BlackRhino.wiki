@@ -30,6 +30,16 @@ This Wiki page contains documentation, that mainly deals with the master branch,
 
 [__EXAMPLES__](https://github.com/cogeorg/black_rhino/wiki/4.-Examples)
 
+[__Simple__](https://github.com/cogeorg/black_rhino/wiki/4.1-Simple)  
+
+[__Noclearing__](https://github.com/cogeorg/black_rhino/wiki/4.2-noclearing)  
+
+[__Withclearing__](https://github.com/cogeorg/black_rhino/wiki/4.3-withclearing)  
+
+[__Solow__](https://github.com/cogeorg/black_rhino/wiki/4.4-Solow)  
+
+[__deGroot__](https://github.com/cogeorg/black_rhino/wiki/4.5-DeGroot)  
+
 [__TESTING__](https://github.com/cogeorg/black_rhino/wiki/5.-Testing)
 
 [__HOW TO CONTRIBUTE__](https://github.com/cogeorg/black_rhino/wiki/6.-How-to-contribute)
