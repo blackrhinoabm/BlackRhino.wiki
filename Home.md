@@ -24,54 +24,9 @@ This Wiki page contains documentation, that mainly deals with the master branch,
 
 [__Using black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.2-Using-black_rhino)
 
-[__The Internal Organisation of black_rhino__]()
+[__The Internal Organisation of black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.3-Internal-organisation)
 
-
-
-The optimization behavior of agents is based on the Solow growth model, and described in principle in http://www.pitt.edu/~mgahagan/Solow.htm
-
-Bank is only an intermediary in the exchange the labour for ownership of capital (when household sells labour they get a deposit financed by the loan given to the firm, when the firm sells goods they get a deposit financed by the loan given to the household, these are netted at the end of each simulation step; conversely the imbalance between trade of labour and goods is netted and represents the ownership of firm’s capital by household). We can’t start with zero capital for technical reasons (Cobb-Douglas production function gives zero for zero capital), so the config file has starting capital ownership of 30 monetary units (and corresponding loan/deposit structure of 30 monetary units). The household is endowed every step of the simulation with 24 units of labour. We fix the price of the good produced in the economy (perishable) to 10 units, the price of the labour is found through Walrasian auction based on Cobb-Douglas production function, maximisation of profits for firms, and utility for households given by ln(units_consumed)+ln(25-labour_sold). The details of the math involved will be found immediately below. This cycle runs the number of times specified and works as the original Solow model, so that is there is growth in capital accumulated, but it’s slowing down with time. The derivation of the supply and demand functions follow, which are instrumental to the way the model works. The price of goods (p) is fixed to 10, the price of labour (w) is found through Walrasian auction, there is a capital stock (c), and at equilibrium household sells some amount of labour (l), and the firm in turns produces some amount of goods (y) and sells them at price p. The household maximises utility given as:
-
-U=ln⁡(y)+ln⁡(25-l)
-
-Taking into account the production function (Cobb-Douglas):
-
-y=α*l^β*c^γ
-
-Maximum utility is given by:
-
-(d/dl)ln⁡(α*l^β*c^γ)+ln⁡(25-l)=0
-
-Which finds the demand function of the household as:
-
-l=(25*w-c)/(2*w)
-
-Firm maximises profits: π=yp-wl, or:
-
-max(α*l^β*c^γ p-wl)
-
-Which gives the firm’s supply of labour function as:
-
-l=(w/(α*β*c^γ*p))^(1/(β-1))
-
-After firms acquire labour as explain below they produce given the C-D production function, and attempt to sell all their stock (as the good is perishable, and the price is fixed). The household attempts to buy goods for the percentage of their wealth given by their propensity to consume (1 – propensity to save). As can be readily seen this step depends entirely on the step above, where labour was sold.
-
-WORK IN PROGRESS: the financial sector is being worked on, deposit and loan fluctuations as well as maturity mismatch between these will give rise to interbank market. Portfolio optimisation with portfolios of external assets will also be added. Further details to come with time.
-
-The above roughly specifies the update algorithm that describes how the system evolves from one state to another. This update algorithm is part of the class Updater and constitutes the main part of the model Dynamics. To simplify debugging, the updater is not called directly from __main__(), there rather is a class Runner which contains a runner.do_run() that is executed in a loop within __main__().
-
-The runner does three things. First, it takes care of the actual update step by calling updater.do_update(). Second, it checks whether there is a Shock in the current update step. If so, class Shock can execute a shock (shocks can easily be expanded). And third, the runner takes care of the Measurements, implemented in class Measurement. At each update step, there will be a measurement of all the state variables, stored in a histogram that is written to the hard disk at the end of the run. For reference, measurement config file typically looks like this:
-
-```xml
-<measurement identifier='test_output'>
-    <parameter type='filename' value='TestMeasurement.csv'></parameter>
-    <parameter type='output' column='1' header='Step' value='current_step'></parameter>
-    <parameter type='output' column='2' header='Deposits' value='household_deposits' ></parameter>
-</measurement>
-```
-
-This structure ensures that the code is easier to debug and adapt. Details about the interface of each class can be found within the actual .py files.
-
+[__Optimisation within black_rhino__]()
 
 __Test Your Code__
 
