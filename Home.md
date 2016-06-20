@@ -8,9 +8,9 @@ In particular it is based on an abstract framework for economic agent-based mode
 
 The **master** branch is the default basis to be used as a stepping stone for future agent-based models, and should be the default branch for new users to look at and use.
 
-**Mika **is the branch aimed at a model of the financial system, particularly interested in modelling the interbank lending and common portfolios networks. The main branch is the base for a financial model, and is aimed to be the base for further models.
+**Mika** is the branch aimed at a model of the financial system, particularly interested in modelling the interbank lending and common portfolios networks. The main branch is the base for a financial model, and is aimed to be the base for further models.
 
-**old_rhino **contains the previous version of the model, still available in Sourceforge, but is considered a legacy version and no longer supported.
+**old_rhino** contains the previous version of the model, still available in Sourceforge, but is considered a legacy version and no longer supported.
 
 This Wiki page contains documentation, that mainly deals with the master branch, but should also be useful for other branches, excluding the legacy old_rhino branch. See below and the sidebar for the table of contents.
 
@@ -21,10 +21,6 @@ This Wiki page contains documentation, that mainly deals with the master branch,
 [__INSTRUCTIONS__](https://github.com/cogeorg/black_rhino/wiki/3.-Instructions)
 
 __Introduction__
-
-black_rhino is an open source easy-to-use-and-adapt economic/financial network multi-agent simulation (MAS) that serves two purposes. First, it can be used as a practical tool to simulate and analyse a model economic / banking system. This is particularly handy for central banks and policy makers, as black_rhino fills a gap in the policy-toolbox. Second, and perhaps more importantly, it is a python module that can be easily adapted, changed, and modified for research purposes. It is intended to reduce the amount of work necessary to write an economic or financial MAS and hence allows researchers to focus on the economic questions instead of worrying about code design patterns and basic functionality. As such it may be particularly useful for both experienced researchers as well as graduate and PhD students.
-
-This software is intended for educational and research purposes. Despite best efforts, we cannot fully rule out the possibility of errors and bugs. A number of tests are provided together with the software that aim to minimize this risk, but the use of black_rhino is entirely at your own risk.
 
 Please note: black_rhino is published under the GNU GPL v3. If you are unsure about the implications, check the website of the Free Software Foundations.
 
