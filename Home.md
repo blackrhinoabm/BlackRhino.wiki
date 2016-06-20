@@ -28,6 +28,4 @@ This Wiki page contains documentation, that mainly deals with the master branch,
 
 [__Optimisation within black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.4-Optimisation-in-black_rhino)
 
-[__TESTING__]()
-
-**Please note:** black_rhino is published under the GNU GPL v3. If you are unsure about the implications, check the website of the Free Software Foundations.
+[__TESTING__](https://github.com/cogeorg/black_rhino/wiki/5.-Testing)
