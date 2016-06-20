@@ -28,6 +28,8 @@ This Wiki page contains documentation, that mainly deals with the master branch,
 
 [__Optimisation within black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.4-Optimisation-in-black_rhino)
 
+[__EXAMPLES__](https://github.com/cogeorg/black_rhino/wiki/4.-Examples)
+
 [__TESTING__](https://github.com/cogeorg/black_rhino/wiki/5.-Testing)
 
 [__HOW TO CONTRIBUTE__](https://github.com/cogeorg/black_rhino/wiki/6.-How-to-contribute)
