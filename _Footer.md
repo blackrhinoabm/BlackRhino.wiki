@@ -1,0 +1,1 @@
+**Please note:** black_rhino is published under the GNU GPL v3. If you are unsure about the implications, check the website of the Free Software Foundations.
