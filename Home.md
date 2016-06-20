@@ -20,33 +20,13 @@ This Wiki page contains documentation, that mainly deals with the master branch,
 
 [__INSTRUCTIONS__](https://github.com/cogeorg/black_rhino/wiki/3.-Instructions)
 
-__Introduction__
+[__Introduction__](https://github.com/cogeorg/black_rhino/wiki/3.1-Introduction)
 
 Please note: black_rhino is published under the GNU GPL v3. If you are unsure about the implications, check the website of the Free Software Foundations.
 
+[__Using black_rhino__]()
 
-__Using black_rhino__
-
-First of all, you have to distinguish between a Python version based on Windows and a version based on Linux. Depending on your system you have to un/comment on statement in the main black_rhino start file. In order to execute black_rhino for Window you have to use
-args=['./black_rhino.py',  "tests/environments/", "test_all_methods",  "tests/log/"]
-while when using Linux the "args = sys.argv" has to be used. The respective other statement should be made inactive by marking it as a comment.
-
-Usage:  
-./black_rhino.py $environment_directory/ $environment_identifier $log_directory/  
-Example:  
-./black_rhino.py tests/environments/ test_all_methods tests/log/  
-
-Even though black_rhino is intended to be easy to use and adapt, this does not make it entirely easy to use the first time. This section outlines the basic usage, a later section elaborates on the program's internal logic.
-
-The environment file is the file that determines in which economic environment the simulation takes place. It is located in the environment_directory/ and denoted by the environment_identifier (e.g. test10) and without the .xml extension. All the parameters that are specific to the macroeconomy and the regulatory environment are stored here. Also, a number of parameters that are common to all banks (or firms, households, and the central bank) are collected in the environment file.
-
-The first type of output that black_rhino generates are measurements and can be found in the measurement_directory/ specified in the config file for the environment. The contents of the measurement file are specified within the config file for measurement and also within the Measurement class itself. These are comma-separated files. The data have to be transformed into result files that can be plotted e.g. using gnuplot. I usually use R to read the histograms and create mean, std deviation, etc. and then gnuplot for the plotting itself. But of course you can also use R for plotting.
-
-The other type of output is a log file, created in log_directory/ (typically log/) that is named $identifier.log and contains information about the run. The logfile is useful in many circumstances, as it will report a number of errors that could occur (e.g. through misusage or because a certain exception was triggered in the run) and also give information how long a run takes (which is very useful, as you can start a run with one simulation only and then extrapolate how long 1000 simulations would take).
-
-Note that more details about specific files within black_rhino can be found within the files themselves as docstrings and code comments, as well as within the examples/ where you can see .docx documentation files.
-
-__The Internal Organisation of black_rhino__
+[__The Internal Organisation of black_rhino__]()
 
 Besides using black_rhino for financial/economic multi-agent simulations, modifying the source code will be the most common task one faces. This section outlines the internal organization of black_rhino and explains some of its design principles.
 
