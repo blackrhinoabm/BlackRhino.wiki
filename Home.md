@@ -14,32 +14,32 @@ The **master** branch is the default basis to be used as a stepping stone for fu
 
 This Wiki page contains documentation, that mainly deals with the master branch, but should also be useful for other branches, excluding the legacy old_rhino branch. See below and the sidebar for the table of contents.
 
-[__INSTALLATION__](https://github.com/cogeorg/black_rhino/wiki/1.-Installation)
+[__1. INSTALLATION__](https://github.com/cogeorg/black_rhino/wiki/1.-Installation)
 
-[__FOLDER STRUCTURE__](https://github.com/cogeorg/black_rhino/wiki/2.-Folder-structure)
+[__2. FOLDER STRUCTURE__](https://github.com/cogeorg/black_rhino/wiki/2.-Folder-structure)
 
-[__INSTRUCTIONS__](https://github.com/cogeorg/black_rhino/wiki/3.-Instructions)
+[__3. INSTRUCTIONS__](https://github.com/cogeorg/black_rhino/wiki/3.-Instructions)
 
-[__Introduction__](https://github.com/cogeorg/black_rhino/wiki/3.1-Introduction)
+[__3.1 Introduction__](https://github.com/cogeorg/black_rhino/wiki/3.1-Introduction)
 
-[__Using black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.2-Using-black_rhino)
+[__3.2 Using black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.2-Using-black_rhino)
 
-[__The Internal Organisation of black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.3-Internal-organisation)
+[__3.3 The Internal Organisation of black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.3-Internal-organisation)
 
-[__Optimisation within black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.4-Optimisation-in-black_rhino)
+[__3.4 Optimisation within black_rhino__](https://github.com/cogeorg/black_rhino/wiki/3.4-Optimisation-in-black_rhino)
 
-[__EXAMPLES__](https://github.com/cogeorg/black_rhino/wiki/4.-Examples)
+[__4. EXAMPLES__](https://github.com/cogeorg/black_rhino/wiki/4.-Examples)
 
-[__Simple__](https://github.com/cogeorg/black_rhino/wiki/4.1-Simple)  
+[__4.1 Simple__](https://github.com/cogeorg/black_rhino/wiki/4.1-Simple)  
 
-[__Noclearing__](https://github.com/cogeorg/black_rhino/wiki/4.2-noclearing)  
+[__4.2 Noclearing__](https://github.com/cogeorg/black_rhino/wiki/4.2-noclearing)  
 
-[__Withclearing__](https://github.com/cogeorg/black_rhino/wiki/4.3-withclearing)  
+[__4.3 Withclearing__](https://github.com/cogeorg/black_rhino/wiki/4.3-withclearing)  
 
-[__Solow__](https://github.com/cogeorg/black_rhino/wiki/4.4-Solow)  
+[__4.4 Solow__](https://github.com/cogeorg/black_rhino/wiki/4.4-Solow)  
 
-[__deGroot__](https://github.com/cogeorg/black_rhino/wiki/4.5-DeGroot)  
+[__4.5 deGroot__](https://github.com/cogeorg/black_rhino/wiki/4.5-DeGroot)  
 
-[__TESTING__](https://github.com/cogeorg/black_rhino/wiki/5.-Testing)
+[__5. TESTING__](https://github.com/cogeorg/black_rhino/wiki/5.-Testing)
 
-[__HOW TO CONTRIBUTE__](https://github.com/cogeorg/black_rhino/wiki/6.-How-to-contribute)
+[__6. HOW TO CONTRIBUTE__](https://github.com/cogeorg/black_rhino/wiki/6.-How-to-contribute)
